@@ -36,7 +36,7 @@
     #ac-ta { resize:none; min-height:40px; max-height:96px; overflow-y:auto; }
     #ac-notif { animation: ac-ni 0.3s ease; transform-origin:bottom right; }
     @keyframes ac-ni { from{opacity:0;transform:scale(0.9) translateY(6px)} to{opacity:1;transform:scale(1)} }
-    .ac-chip:hover { background:#42b883!important; color:#fff!important; border-color:#42b883!important; }
+    .ac-chip:hover { background:#13745c!important; color:#fff!important; border-color:#13745c!important; }
     .ac-send:disabled { background:#cbd5e1!important; cursor:not-allowed; }
     .dark .ac-send:disabled { background:#334155!important; }
     .ac-bot a { color:#059669; text-decoration:underline; }
@@ -59,7 +59,7 @@
   notifEl.style.cssText = "position:fixed !important; bottom:96px; right:24px; z-index:2147483646; max-width:196px;";
   notifEl.innerHTML = `
     <p class="text-sm leading-snug text-slate-600 dark:text-slate-300">
-      <span class="font-semibold text-[#42b883]">Hey there!</span><br>
+      <span class="font-semibold text-[#13745c]">Hey there!</span><br>
       Ask me anything about my work 👋
     </p>
     <div style="position:absolute;bottom:-7px;right:12px;width:0;height:0;
@@ -74,11 +74,11 @@
   fabEl.setAttribute("onclick", "window._acChat.toggle()");
   fabEl.setAttribute("class",
     "w-14 h-14 rounded-full " +
-    "bg-[#42b883] hover:bg-[#3aa876] " +
+    "bg-[#13745c] hover:bg-[#0d5c49] " +
     "flex items-center justify-center " +
-    "shadow-[0_4px_18px_rgba(66,184,131,0.45)] " +
+    "shadow-[0_4px_18px_rgba(19,116,92,0.35)] " +
     "transition-colors focus:outline-none " +
-    "focus:ring-2 focus:ring-[#42b883] focus:ring-offset-2"
+    "focus:ring-2 focus:ring-[#13745c] focus:ring-offset-2"
   );
   fabEl.style.cssText = "position:fixed !important; bottom:24px; right:24px; z-index:2147483647;";
   fabEl.innerHTML = `
@@ -108,7 +108,7 @@
   winEl.style.cssText = "position:fixed !important; bottom:96px; right:24px; z-index:2147483646;";
   winEl.innerHTML = `
     <!-- Header -->
-    <div class="flex items-center gap-3 px-4 py-3 bg-[#42b883] flex-shrink-0">
+    <div class="flex items-center gap-3 px-4 py-3 bg-[#13745c] flex-shrink-0">
       <div class="w-9 h-9 rounded-full bg-white/25 flex-shrink-0
                   flex items-center justify-center
                   text-white text-xs font-bold tracking-wide">
@@ -154,12 +154,12 @@
                text-slate-800 dark:text-slate-100
                placeholder-gray-400 dark:placeholder-slate-500
                text-sm px-3.5 py-2.5
-               focus:outline-none focus:ring-2 focus:ring-[#42b883]/30 focus:border-[#42b883]
+               focus:outline-none focus:ring-2 focus:ring-[#13745c]/30 focus:border-[#13745c]
                transition-colors">
       </textarea>
       <button id="ac-send" onclick="window._acChat.send()"
         aria-label="Send"
-        class="ac-send w-10 h-10 rounded-xl bg-[#42b883] hover:bg-[#3aa876]
+        class="ac-send w-10 h-10 rounded-xl bg-[#13745c] hover:bg-[#0d5c49]
                flex items-center justify-center flex-shrink-0
                transition-colors focus:outline-none">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
@@ -207,7 +207,7 @@
     if (role === "user") {
       row.innerHTML = `
         <div class="max-w-[80%] text-sm leading-relaxed px-4 py-2.5
-                    bg-[#42b883] text-white
+                    bg-[#13745c] text-white
                     rounded-2xl rounded-br-sm">
           ${esc(text)}
         </div>`;

@@ -1,22 +1,22 @@
 {
   "name": "Aldrin Caballero | Full-Stack Developer",
   "short_name": "Aldrin_dev",
-  "description": "Portfolio and resume of Aldrin Caballero, a full-stack web developer building ERP and business applications with Laravel, Vue.js, PHP, and CodeIgniter.",
+  "description": "Portfolio and resume of Aldrin Caballero, a full-stack web developer building school ERP systems, CMS-enabled school websites, and development workflow tools.",
   "icons": [
     {
-      "src": "./android-chrome-192x192.png?v=20261221.4",
+      "src": "./android-chrome-192x192.png?v=20261221.6",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./android-chrome-512x512.png?v=20261221.4",
+      "src": "./android-chrome-512x512.png?v=20261221.6",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     }
   ],
-  "theme_color": "#42b883",
+  "theme_color": "#13232c",
   "background_color": "#1a1a1a",
   "display": "standalone",
   "start_url": "./",

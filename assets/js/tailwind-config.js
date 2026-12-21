@@ -12,14 +12,14 @@ tailwind.config = {
       },
       fontFamily: {
         sans: [
-          "Poppins",
+          "DM Sans",
           "Segoe UI",
           "Roboto",
           "Helvetica",
           "Arial",
           "sans-serif",
         ],
-        mono: ["Fira Code", "Courier New", "monospace"],
+        mono: ["IBM Plex Mono", "Courier New", "monospace"],
       },
     },
   },

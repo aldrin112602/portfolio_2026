@@ -9,20 +9,8 @@ createApp({
         name: "Aldrin Caballero",
         role: "Full-Stack Web Developer",
         intro:
-          "Full-stack web developer building business applications with Laravel, Vue.js, PHP, and modern web technologies.",
+          "I build and maintain school ERP systems, including Clinic Management with RFID tapping, Guidance Management, and HR Evaluation. I also develop and manage school websites with CMS capabilities and create tools that improve development workflows."
       },
-      typedText: "",
-      typingPhrases: [
-        "Full-Stack Web Developer",
-        "PHP & Laravel Developer",
-        "Vue.js Developer",
-        "ERP & Business Applications",
-        "AI-Assisted Software Development",
-      ],
-      currentPhraseIndex: 0,
-      currentCharIndex: 0,
-      isDeleting: false,
-      typingSpeed: 100,
 
       about: {
         description:
@@ -38,7 +26,7 @@ createApp({
           duration: "July 2025 – Present",
           current: true,
           description:
-            "Develop and maintain ERP applications using Laravel, Vue.js, and CodeIgniter, contributing across frontend and backend work. Use AI-assisted tools such as Cursor and OpenAI Codex to speed up implementation and build task-specific developer tools when needed. Review pull requests, collaborate with developers and QA, and present website demos to clients onsite when needed.",
+            "Build and maintain school ERP systems, including Clinic Management with RFID tapping, Guidance Management, and HR Evaluation. Develop and manage CMS-enabled school websites, and create workflow tools with AI assistance from Cursor and OpenAI Codex. Review pull requests, collaborate with developers and QA, and present website demos to clients online or at client sites as needed.",
           tech: [
             { name: "Laravel", icon: "fab fa-laravel" },
             { name: "Vue.js", icon: "fab fa-vuejs" },
@@ -138,22 +126,22 @@ createApp({
             "https://github.com/aldrin112602/Tingloy-Ferry-Reservation-System",
           tags: ["Laravel 12", "React", "TypeScript", "Tailwind.css"],
         },
-        {
-          title: "Cookpal Front-end | Personal Recipe App",
-          description:
-            "Mobile app built with Ionic and React, powered by a Laravel API. Explore, save, and create recipes with meal planning features.",
-          url: "https://github.com/aldrin112602/CookPal",
-          repository: "https://github.com/aldrin112602/CookPal",
-          tags: ["Ionic", "React", "Laravel API", "TypeScript", "Tailwind.css"],
-        },
-        {
-          title: "Cookpal Backend API",
-          description:
-            "Laravel API for the Cookpal mobile app, supporting recipe browsing and user features such as saving and creating recipes.",
-          url: "https://github.com/aldrin112602/CookPal-API",
-          repository: "https://github.com/aldrin112602/CookPal-API",
-          tags: ["Ionic", "React", "Laravel API", "TypeScript", "Tailwind.css"],
-        },
+        // {
+        //   title: "Cookpal Front-end | Personal Recipe App",
+        //   description:
+        //     "Mobile app built with Ionic and React, powered by a Laravel API. Explore, save, and create recipes with meal planning features.",
+        //   url: "https://github.com/aldrin112602/CookPal",
+        //   repository: "https://github.com/aldrin112602/CookPal",
+        //   tags: ["Ionic", "React", "Laravel API", "TypeScript", "Tailwind.css"],
+        // },
+        // {
+        //   title: "Cookpal Backend API",
+        //   description:
+        //     "Laravel API for the Cookpal mobile app, supporting recipe browsing and user features such as saving and creating recipes.",
+        //   url: "https://github.com/aldrin112602/CookPal-API",
+        //   repository: "https://github.com/aldrin112602/CookPal-API",
+        //   tags: ["Ionic", "React", "Laravel API", "TypeScript", "Tailwind.css"],
+        // },
         {
           title: "Mail API",
           description:
@@ -171,15 +159,15 @@ createApp({
             "https://github.com/aldrin112602/inntayan-cabin-reservation",
           tags: ["PHP", "Bootstrap", "jQuery", "PHP Mailer"],
         },
-        {
-          title: "PIMS",
-          description:
-            "A comprehensive population information management system that enables registration of residents, automated record keeping, demographic analysis, and reporting. Built to improve efficiency, accuracy, and accessibility of population data for local governance.",
-          url: "https://github.com/aldrin112602/Population-Information-Management-System",
-          repository:
-            "https://github.com/aldrin112602/Population-Information-Management-System",
-          tags: ["PHP", "Bootstrap", "jQuery", "PHP Mailer"],
-        },
+        // {
+        //   title: "PIMS",
+        //   description:
+        //     "A comprehensive population information management system that enables registration of residents, automated record keeping, demographic analysis, and reporting. Built to improve efficiency, accuracy, and accessibility of population data for local governance.",
+        //   url: "https://github.com/aldrin112602/Population-Information-Management-System",
+        //   repository:
+        //     "https://github.com/aldrin112602/Population-Information-Management-System",
+        //   tags: ["PHP", "Bootstrap", "jQuery", "PHP Mailer"],
+        // },
       ],
 
       contact: {
@@ -233,39 +221,7 @@ createApp({
       this.mobileMenuOpen = false;
     },
 
-    typeText() {
-      const currentPhrase = this.typingPhrases[this.currentPhraseIndex];
 
-      if (!this.isDeleting) {
-        if (this.currentCharIndex < currentPhrase.length) {
-          this.typedText = currentPhrase.substring(
-            0,
-            this.currentCharIndex + 1,
-          );
-          this.currentCharIndex++;
-          setTimeout(() => this.typeText(), this.typingSpeed);
-        } else {
-          setTimeout(() => {
-            this.isDeleting = true;
-            this.typeText();
-          }, 2000);
-        }
-      } else {
-        if (this.currentCharIndex > 0) {
-          this.typedText = currentPhrase.substring(
-            0,
-            this.currentCharIndex - 1,
-          );
-          this.currentCharIndex--;
-          setTimeout(() => this.typeText(), 50);
-        } else {
-          this.isDeleting = false;
-          this.currentPhraseIndex =
-            (this.currentPhraseIndex + 1) % this.typingPhrases.length;
-          setTimeout(() => this.typeText(), 500);
-        }
-      }
-    },
   },
   mounted() {
     if (
@@ -280,6 +236,5 @@ createApp({
       document.documentElement.classList.remove("dark");
     }
 
-    this.typeText();
   },
 }).mount("#app");
