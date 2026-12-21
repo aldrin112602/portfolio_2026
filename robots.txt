@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aldrin-portfolio-2026.netlify.app/sitemap.xml
+Sitemap: https://aldrin-caballero.netlify.app/sitemap.xml

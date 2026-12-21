@@ -1,6 +1,6 @@
 const rateStore = new Map();
 
-const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || "https://aldrin-portfolio-2026.netlify.app";
+const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || "https://aldrin-caballero.netlify.app";
 const MODEL = "claude-haiku-4-5-20251001";
 const MAX_INPUT_CHARS = 700;
 const MAX_MESSAGES = 6;
