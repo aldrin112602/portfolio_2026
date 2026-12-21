@@ -1,7 +1,8 @@
 const rateStore = new Map();
 
 const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || "https://aldrin-caballero.netlify.app";
-const MODEL = "claude-haiku-4-5-20251001";
+const GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions";
+const MODEL = "openai/gpt-oss-20b";
 const MAX_INPUT_CHARS = 700;
 const MAX_MESSAGES = 6;
 const SHORT_LIMIT = 8;
@@ -32,7 +33,7 @@ Known facts:
 - LinkedIn: linkedin.com/in/aldrin02
 - Current work: Junior Software Engineer at OrangeApps, Inc. since July 1, 2025. Calculate current tenure from that start date whenever asked. Builds and maintains school ERP systems, including Clinic Management with RFID tapping, Guidance Management, and HR Evaluation; develops and manages school websites with CMS capabilities; and creates workflow tools with AI assistance from Cursor and OpenAI Codex. Reviews pull requests, collaborates with developers and QA, and presents website demos to clients online or at client sites as needed.
 - Previous work: Freelance Full-Stack Developer from January 2022 to June 2025
-- CV: Visitors can download my CV from /assets/pdf/Aldrin-Caballero-Resume-2027.pdf?v=20261221.7
+- CV: Visitors can download my CV from /assets/pdf/Aldrin-Caballero-Resume-2027.pdf?v=20261221.8
 - Backend: Laravel, PHP, CodeIgniter, Node.js, Express.js, REST APIs
 - Frontend: Vue.js, React, JavaScript, TypeScript, Tailwind CSS, Bootstrap, HTML, CSS, Axios
 - Database: MySQL, SQLite
@@ -170,24 +171,44 @@ exports.handler = async function (event) {
     });
   }
 
+  const apiKey = process.env.GROQ_API_KEY;
+  if (!apiKey) {
+    return reply(503, { error: "Chat is not configured yet. Add GROQ_API_KEY to the Netlify environment variables." });
+  }
+
   try {
-    const res = await fetch("https://api.anthropic.com/v1/messages", {
+    const res = await fetch(GROQ_API_URL, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "x-api-key": process.env.ANTHROPIC_API_KEY,
-        "anthropic-version": "2023-06-01",
+        Authorization: `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 350,
-        system: SYSTEM_PROMPT,
-        messages,
+        max_completion_tokens: 350,
+        messages: [
+          { role: "system", content: SYSTEM_PROMPT },
+          ...messages,
+        ],
       }),
     });
 
-    const data = await res.json();
-    return reply(res.status, data);
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) {
+      if (res.status === 401) {
+        return reply(502, { error: "Groq rejected the API key. Check GROQ_API_KEY in Netlify." });
+      }
+      if (res.status === 429) {
+        return reply(429, { error: "Groq's free API limit was reached. Please try again later." });
+      }
+      return reply(502, { error: "AI service temporarily unavailable" });
+    }
+
+    const content = data.choices?.[0]?.message?.content;
+    if (typeof content !== "string" || !content.trim()) {
+      return reply(502, { error: "AI service returned an empty response" });
+    }
+    return reply(200, { content: [{ type: "text", text: content.trim() }] });
   } catch {
     return reply(502, { error: "AI service temporarily unavailable" });
   }

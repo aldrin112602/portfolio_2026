@@ -267,7 +267,7 @@
       el.appendChild(btn);
     });
   }
-  async function callClaude(userMsg) {
+  async function callGroq(userMsg) {
     state.history.push({ role: "user", content: userMsg });
     const recentHistory = state.history.slice(-6);
 
@@ -340,7 +340,7 @@
       showTyping();
 
       try {
-        const reply = await callClaude(text);
+        const reply = await callGroq(text);
         removeTyping();
         addMsg("bot", reply);
       } catch (err) {
