@@ -9,15 +9,15 @@ createApp({
         name: "Aldrin Caballero",
         role: "Full-Stack Web Developer",
         intro:
-          "Specializing in building exceptional digital experiences with Laravel, Vue.js, and modern web technologies.",
+          "Full-stack web developer building business applications with Laravel, Vue.js, PHP, and modern web technologies.",
       },
       typedText: "",
       typingPhrases: [
         "Full-Stack Web Developer",
-        "Laravel Specialist",
-        "Vue.js Expert",
-        "API Architect",
-        "Problem Solver",
+        "PHP & Laravel Developer",
+        "Vue.js Developer",
+        "ERP & Business Applications",
+        "AI-Assisted Software Development",
       ],
       currentPhraseIndex: 0,
       currentCharIndex: 0,
@@ -26,9 +26,9 @@ createApp({
 
       about: {
         description:
-          "I am a passionate developer with deep expertise in both back-end architecture and front-end interactivity. I bridge the gap between complex logic and user-friendly design.",
+          "I am a full-stack web developer working as a Junior Software Engineer, with earlier freelance experience building web applications. I work with Laravel, Vue.js, CodeIgniter, PHP, and JavaScript.",
         subDescription:
-          "My workflow focuses on clean, maintainable code using the best tools for the job. Whether it is a complex dashboard using React or a monolithic application with Laravel and Blade, I deliver optimized results.",
+          "My work spans frontend and backend development, database integration, and REST APIs. I value clear communication, maintainable code, and close collaboration with developers and QA.",
       },
 
       experience: [
@@ -36,8 +36,9 @@ createApp({
           role: "Junior Software Engineer",
           company: "OrangeApps, Inc.",
           duration: "July 2025 – Present",
+          current: true,
           description:
-            "Developing and maintaining production-level web applications. Working with APIs, databases, and modern JavaScript frameworks while collaborating with a professional engineering team.",
+            "Develop and maintain ERP applications using Laravel, Vue.js, and CodeIgniter, contributing across frontend and backend work. Use AI-assisted tools such as Cursor and OpenAI Codex to speed up implementation and build task-specific developer tools when needed. Review pull requests, collaborate with developers and QA, and present website demos to clients onsite when needed.",
           tech: [
             { name: "Laravel", icon: "fab fa-laravel" },
             { name: "Vue.js", icon: "fab fa-vuejs" },
@@ -46,14 +47,16 @@ createApp({
             { name: "Git", icon: "fab fa-git-alt" },
             { name: "Github", icon: "fab fa-github-alt" },
             { name: "Figma", icon: "fab fa-figma" },
+            { name: "Cursor", icon: "fas fa-wand-magic-sparkles" },
+            { name: "OpenAI Codex", icon: "fas fa-wand-magic-sparkles" },
           ],
         },
         {
           role: "Freelance Full-Stack Developer",
           company: "Self-Employed",
-          duration: "2022 - 2025",
+          duration: "January 2022 – June 2025",
           description:
-            "Delivered full-stack solutions including management systems, reservation platforms, and admin dashboards for clients.",
+            "Built custom web applications for clients, including management systems and reservation platforms. Handled interface development, backend logic, database integration, and project requirements.",
           tech: [
             { name: "Laravel", icon: "fab fa-laravel" },
             { name: "PHP", icon: "fab fa-php" },
@@ -77,13 +80,6 @@ createApp({
         },
       ],
 
-      stats: [
-        { label: "Years Experience", value: "4+" },
-        { label: "Projects Completed", value: "25+" },
-        { label: "Happy Clients", value: "15+" },
-        { label: "Technologies", value: "8+" },
-      ],
-
       skills: [
         { name: "Laravel", icon: "fab fa-laravel", color: "#ff2d20" },
         { name: "Vue.js", icon: "fab fa-vuejs", color: "#42b883" },
@@ -105,9 +101,20 @@ createApp({
         { name: "PHP Mailer", icon: "fas fa-envelope", color: "#00758f" },
         { name: "Face-api.js", icon: "fas fa-smile", color: "#6C63FF" },
         { name: "REST API", icon: "fas fa-plug", color: "#4A90E2" },
+        { name: "AI-Assisted Development", icon: "fas fa-wand-magic-sparkles", color: "#7c3aed" },
+        { name: "Cursor", icon: "fas fa-code", color: "#0f172a" },
+        { name: "OpenAI Codex", icon: "fas fa-robot", color: "#10a37f" },
       ],
 
       projects: [
+        {
+          title: "XAMPP Database Toolkit",
+          description:
+            "A Windows utility for importing 1 GB+ school SQL dumps into local XAMPP with checkpointed, resumable processing. Built after large command-line imports failed, it is now used by coworkers to speed up local testing and database troubleshooting. Includes a SQL console and development-data sanitizer.",
+          url: "https://github.com/aldrin112602/XAMPP-Database-Toolkit",
+          repository: "https://github.com/aldrin112602/XAMPP-Database-Toolkit",
+          tags: ["Python", "MySQL / MariaDB", "XAMPP", "PyInstaller"],
+        },
         {
           title: "WebInn | School Management System",
           description:
@@ -142,7 +149,7 @@ createApp({
         {
           title: "Cookpal Backend API",
           description:
-            "Mobile app built with Ionic and React, powered by a Laravel API. Explore, save, and create recipes with meal planning features.",
+            "Laravel API for the Cookpal mobile app, supporting recipe browsing and user features such as saving and creating recipes.",
           url: "https://github.com/aldrin112602/CookPal-API",
           repository: "https://github.com/aldrin112602/CookPal-API",
           tags: ["Ionic", "React", "Laravel API", "TypeScript", "Tailwind.css"],
@@ -154,14 +161,6 @@ createApp({
           url: "https://github.com/aldrin112602/mail-api-v1",
           repository: "https://github.com/aldrin112602/mail-api-v1",
           tags: ["Node.js", "Express", "REST API", "Render"],
-        },
-        {
-          title: "Swiftlink | Fiber Internet Website",
-          description:
-            "Fiber internet billing and subscription management system supporting multiple user roles including Admin, Lineman, and Subscribers.",
-          url: "https://github.com/aldrin112602/swiftlink-v2",
-          repository: "https://github.com/aldrin112602/swiftlink-v2",
-          tags: ["PHP", "Bootstrap", "jQuery", "MySQL"],
         },
         {
           title: "Inntayan Cabin Reservation System",
@@ -187,6 +186,32 @@ createApp({
         email: "caballeroaldrin02@gmail.com",
       },
     };
+  },
+  computed: {
+    experienceDuration() {
+      const start = new Date(2025, 6, 1);
+      const now = new Date();
+      let totalMonths =
+        (now.getFullYear() - start.getFullYear()) * 12 +
+        now.getMonth() -
+        start.getMonth();
+
+      if (now.getDate() < start.getDate()) totalMonths--;
+      totalMonths = Math.max(0, totalMonths);
+
+      const years = Math.floor(totalMonths / 12);
+      const months = totalMonths % 12;
+      const parts = [];
+      if (years) parts.push(`${years} year${years === 1 ? "" : "s"}`);
+      if (months || !years) parts.push(`${months} month${months === 1 ? "" : "s"}`);
+      return parts.join(" ");
+    },
+    stats() {
+      return [
+        { label: "Professional Experience", value: this.experienceDuration },
+        { label: "Featured Projects", value: String(this.projects.length) },
+      ];
+    },
   },
   methods: {
     toggleTheme() {

@@ -30,18 +30,18 @@ Known facts:
 - Email: caballeroaldrin02@gmail.com
 - GitHub: github.com/aldrin112602
 - LinkedIn: linkedin.com/in/aldrin02
-- Current work: Junior Software Engineer at OrangeApps, Inc. since July 1, 2025
-- Previous work: Freelance Full-Stack Developer from 2022 to 2025
-- Experience: Nearly 1 year at OrangeApps, 25+ freelance projects, and 15+ clients
-- CV: Visitors can download my CV from /assets/pdf/2026%20-%20Aldrin%20Caballero%20CV.pdf
-- Backend: Laravel, PHP, Node.js, Express.js, Prisma, REST APIs
-- Frontend: Vue.js, React, JavaScript, TypeScript, Tailwind CSS, Bootstrap, jQuery, CSS3
-- Database: MySQL, Sqlite, MongoDB
-- Mobile: React Native, Ionic
-- Realtime/WebRTC: Socket.IO, peer connections
-- Tools: Git, GitHub, Figma, Postman, VS Code, Chrome DevTools, Windows, Xampp, Netlify, Vercel, Render, Hostinger
-- AI/ML: Face-api.js, TensorFlow.js, Claude, Gemini, Groq, Llama, Anthropic
-- Projects: WebInn, Tingloy Ferry Reservation, OmeTV Clone, Random Video Chat Mobile App, CookPal, CookPal API, Mail API, Swiftlink, Inntayan Cabin Reservation, PIMS
+- Current work: Junior Software Engineer at OrangeApps, Inc. since July 1, 2025. Calculate current tenure from that start date whenever asked. Develops ERP applications, reviews pull requests, collaborates with developers and QA, and presents website demos to clients onsite when needed.
+- Previous work: Freelance Full-Stack Developer from January 2022 to June 2025
+- CV: Visitors can download my CV from /assets/pdf/Aldrin-Caballero-Resume-2027.pdf?v=20261221.4
+- Backend: Laravel, PHP, CodeIgniter, Node.js, Express.js, REST APIs
+- Frontend: Vue.js, React, JavaScript, TypeScript, Tailwind CSS, Bootstrap, HTML, CSS, Axios
+- Database: MySQL, SQLite
+- Mobile: Ionic
+- Tools: Git, GitHub, Figma, Playwright, Cursor, OpenAI Codex
+- AI-assisted development: Uses Cursor and OpenAI Codex to speed up implementation and build task-specific developer tools when needed; do not describe this as AI engineering or model development.
+- AI-related project tools: Face-api.js, TensorFlow.js, Claude, Gemini, Groq (LLaMA 3)
+- Projects: XAMPP Database Toolkit, WebInn, Tingloy Ferry Reservation, CookPal, CookPal API, Mail API, Inntayan Cabin Reservation, PIMS
+- XAMPP Database Toolkit: Windows desktop utility for importing 1 GB+ school SQL dumps into local XAMPP with checkpointed, resumable processing. It was built after large command-line imports failed and is now used by coworkers to speed up local testing and database troubleshooting. It also supports SQL execution, database management, and development-data sanitization. Repository: github.com/aldrin112602/XAMPP-Database-Toolkit
 - For hiring or freelance inquiries, direct visitors to caballeroaldrin02@gmail.com.`;
 
 const TOPIC_PATTERNS = [
@@ -82,7 +82,6 @@ const TOPIC_PATTERNS = [
   /\btingloy\b/i,
   /\bometv\b/i,
   /\bcookpal\b/i,
-  /\bswiftlink\b/i,
   /\binntayan\b/i,
   /\bpims\b/i,
   /\bmail api\b/i,
