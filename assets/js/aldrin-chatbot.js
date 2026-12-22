@@ -48,7 +48,7 @@
 
   const notifEl = document.createElement("div");
   notifEl.id = "ac-notif";
-  notifEl.setAttribute("onclick", "window._acChat.open()");
+  notifEl.addEventListener("click", () => window._acChat.open());
   notifEl.setAttribute("class",
     "cursor-pointer select-none " +
     "bg-white dark:bg-slate-800 " +
@@ -71,7 +71,7 @@
   const fabEl = document.createElement("button");
   fabEl.id = "ac-fab";
   fabEl.setAttribute("aria-label", "Chat with Aldrin");
-  fabEl.setAttribute("onclick", "window._acChat.toggle()");
+  fabEl.addEventListener("click", () => window._acChat.toggle());
   fabEl.setAttribute("class",
     "w-14 h-14 rounded-full " +
     "bg-[#13745c] hover:bg-[#0d5c49] " +
@@ -121,7 +121,7 @@
           AI Assistant · Always online
         </p>
       </div>
-      <button onclick="window._acChat.close()" aria-label="Close"
+      <button id="ac-close" aria-label="Close"
         class="text-white/70 hover:text-white hover:bg-white/15
                transition-colors p-1.5 rounded-lg flex-shrink-0">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
@@ -147,8 +147,6 @@
     <div class="flex items-end gap-2 px-3 py-3 flex-shrink-0">
       <textarea id="ac-ta" rows="1"
         placeholder="Ask me anything…"
-        onkeydown="window._acChat.handleKey(event)"
-        oninput="window._acChat.autoResize(this)"
         class="flex-1 rounded-xl border border-gray-200 dark:border-slate-600
                bg-white dark:bg-slate-800
                text-slate-800 dark:text-slate-100
@@ -157,7 +155,7 @@
                focus:outline-none focus:ring-2 focus:ring-[#13745c]/30 focus:border-[#13745c]
                transition-colors">
       </textarea>
-      <button id="ac-send" onclick="window._acChat.send()"
+      <button id="ac-send"
         aria-label="Send"
         class="ac-send w-10 h-10 rounded-xl bg-[#13745c] hover:bg-[#0d5c49]
                flex items-center justify-center flex-shrink-0
@@ -171,6 +169,11 @@
     </div>
   `;
   document.body.appendChild(winEl);
+
+  winEl.querySelector("#ac-close").addEventListener("click", () => window._acChat.close());
+  winEl.querySelector("#ac-ta").addEventListener("keydown", (event) => window._acChat.handleKey(event));
+  winEl.querySelector("#ac-ta").addEventListener("input", (event) => window._acChat.autoResize(event.currentTarget));
+  winEl.querySelector("#ac-send").addEventListener("click", () => window._acChat.send());
 
   const state = { open: false, loading: false, history: [], firstOpen: true };
   const $ = (id) => document.getElementById(id);
@@ -260,10 +263,10 @@
                        text-slate-500 dark:text-slate-400
                        transition-all duration-150 whitespace-nowrap`;
       btn.textContent = q;
-      btn.onclick = () => {
+      btn.addEventListener("click", () => {
         $("ac-ta").value = q;
         window._acChat.send();
-      };
+      });
       el.appendChild(btn);
     });
   }

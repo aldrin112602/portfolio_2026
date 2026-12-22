@@ -1,4 +1,4 @@
-const ASSET_VERSION = '20261222.2';
+const ASSET_VERSION = '20261222.3';
 const CACHE_NAME = `aldrin-portfolio-${ASSET_VERSION}`;
 const versioned = (path) => `${path}?v=${ASSET_VERSION}`;
 
