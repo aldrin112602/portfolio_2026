@@ -33,7 +33,7 @@ Known facts:
 - LinkedIn: linkedin.com/in/aldrin02
 - Current work: Junior Software Engineer at OrangeApps, Inc. since July 1, 2025. Calculate current tenure from that start date whenever asked. Builds and maintains school ERP systems, including Clinic Management with RFID tapping, Guidance Management, and HR Evaluation; develops and manages school websites with CMS capabilities; and creates workflow tools with AI assistance from Cursor and OpenAI Codex. Reviews pull requests, collaborates with developers and QA, and presents website demos to clients online or at client sites as needed.
 - Previous work: Freelance Full-Stack Developer from January 2022 to June 2025
-- CV: Visitors can download my CV from /assets/pdf/Aldrin-Caballero-Resume-2027.pdf?v=20261221.8
+- CV: Visitors can download my CV from /assets/pdf/Aldrin-Caballero-Resume-2027.pdf?v=20261222.1
 - Backend: Laravel, PHP, CodeIgniter, Node.js, Express.js, REST APIs
 - Frontend: Vue.js, React, JavaScript, TypeScript, Tailwind CSS, Bootstrap, HTML, CSS, Axios
 - Database: MySQL, SQLite
