@@ -1,4 +1,4 @@
-const ASSET_VERSION = '20261222.1';
+const ASSET_VERSION = '20261222.2';
 const CACHE_NAME = `aldrin-portfolio-${ASSET_VERSION}`;
 const versioned = (path) => `${path}?v=${ASSET_VERSION}`;
 
@@ -17,6 +17,7 @@ const ASSETS_TO_CACHE = [
   versioned('/assets/js/tailwind-config.min.js'),
   versioned('/assets/js/vue-app.js'),
   versioned('/assets/js/aldrin-chatbot.js'),
+  versioned('/assets/js/register-service-worker.js'),
 
   // External assets are cached when their response permits it.
   'https://unpkg.com/vue@3/dist/vue.global.js',

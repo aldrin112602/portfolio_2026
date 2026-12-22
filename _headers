@@ -1,4 +1,7 @@
 # Bump ASSET_VERSION in sw.js and the matching v= query strings when local assets change.
+/*
+  Content-Security-Policy: script-src 'self' https://unpkg.com https://cdn.tailwindcss.com 'unsafe-eval'
+
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
