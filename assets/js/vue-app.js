@@ -9,15 +9,17 @@ createApp({
         name: "Aldrin Caballero",
         role: "Full-Stack Web Developer",
         intro:
-          "I build and maintain school ERP systems, including Clinic Management with RFID tapping, Guidance Management, and HR Evaluation. I also develop and manage school websites with CMS capabilities and create tools that improve development workflows."
+          "I build and maintain multitenant school ERP systems and CMS-enabled school websites. My work includes clinic RFID tapping, guidance and evaluation modules, client-requested website features, and tools that help my team troubleshoot development workflows."
       },
 
       about: {
         description:
-          "I am a full-stack web developer working as a Junior Software Engineer, with earlier freelance experience building web applications. I work with Laravel, Vue.js, CodeIgniter, PHP, and JavaScript.",
+          "I am a full-stack web developer and Junior Software Engineer with freelance experience from 2022 to 2025. I build and maintain school ERP systems and CMS-enabled websites, working mainly with PHP, Laravel, CodeIgniter, Vue.js, JavaScript, and MySQL.",
         subDescription:
-          "My work spans frontend and backend development, database integration, and REST APIs. I value clear communication, maintainable code, and close collaboration with developers and QA.",
+          "I also troubleshoot production issues, optimize database queries, review pull requests, and present website demos to clients online or onsite. I use AI-assisted development tools to support coding and testing workflows.",
       },
+
+      education: "Bachelor of Science in Information Technology, East System Colleges of Rizal (2024–2025)",
 
       experience: [
         {
@@ -26,15 +28,15 @@ createApp({
           duration: "July 2025 – Present",
           current: true,
           description:
-            "Build and maintain school ERP systems, including Clinic Management with RFID tapping, Guidance Management, and HR Evaluation. Develop and manage CMS-enabled school websites, and create workflow tools with AI assistance from Cursor and OpenAI Codex. Review pull requests, collaborate with developers and QA, and present website demos to clients online or at client sites as needed.",
+            "Maintain a multitenant, multi-branch ERP used by multiple schools, resolving issues and shipping requested features for clinic (including RFID tapping), guidance, evaluation, canteen, online store, and events (sole developer). Optimized SQL queries, reducing query count by about 78%. Build CMS websites for individual schools and branches, mainly in CodeIgniter with some Laravel, from client requests and supplied designs; work includes a Bootstrap 5.3 redesign with role-based content approval and vulnerability fixes with the website security team. Review pull requests, collaborate with developers and QA, use AI-assisted tools for development and testing, and demo updates online or onsite.",
           tech: [
             { name: "Laravel", icon: "fab fa-laravel" },
-            { name: "Vue.js", icon: "fab fa-vuejs" },
+            { name: "Vue.js 2", icon: "fab fa-vuejs" },
+            { name: "CodeIgniter 3", icon: "fas fa-code" },
             { name: "MySQL", icon: "fas fa-database" },
             { name: "REST API", icon: "fas fa-plug" },
             { name: "Git", icon: "fab fa-git-alt" },
             { name: "Github", icon: "fab fa-github-alt" },
-            { name: "Figma", icon: "fab fa-figma" },
             { name: "Cursor", icon: "fas fa-wand-magic-sparkles" },
             { name: "OpenAI Codex", icon: "fas fa-wand-magic-sparkles" },
           ],
@@ -63,35 +65,45 @@ createApp({
             },
             { name: "Git", icon: "fab fa-git-alt" },
             { name: "Github", icon: "fab fa-github-alt" },
-            { name: "Figma", icon: "fab fa-figma" },
           ],
         },
       ],
 
       skills: [
         { name: "Laravel", icon: "fab fa-laravel", color: "#ff2d20" },
-        { name: "Vue.js", icon: "fab fa-vuejs", color: "#42b883" },
+        { name: "Laravel Excel", icon: "fas fa-file-excel", color: "#217346" },
+        { name: "CodeIgniter 3", icon: "fas fa-code", color: "#ef4223" },
+        { name: "Vue.js 2", icon: "fab fa-vuejs", color: "#42b883" },
         { name: "React", icon: "fab fa-react", color: "#61dafb" },
         { name: "PHP", icon: "fab fa-php", color: "#777bb4" },
+        { name: "Python", icon: "fab fa-python", color: "#3776ab" },
         { name: "MySQL", icon: "fas fa-database", color: "#00758f" },
+        { name: "SQLite", icon: "fas fa-database", color: "#003b57" },
         { name: "JavaScript", icon: "fab fa-js", color: "#f7df1e" },
         { name: "TypeScript", icon: "fab fa-js", color: "#3178c6" },
         { name: "Node.js", icon: "fab fa-node-js", color: "#339933" },
         { name: "Express.js", icon: "fas fa-server", color: "#000000" },
+        { name: "Ionic", icon: "fas fa-mobile-screen", color: "#3880ff" },
         { name: "Prisma", icon: "fas fa-database", color: "#0c344b" },
+        { name: "Socket.IO", icon: "fas fa-plug", color: "#010101" },
+        { name: "WebRTC", icon: "fas fa-video", color: "#333333" },
+        { name: "Stripe (sandbox)", icon: "fab fa-stripe", color: "#635bff" },
+        { name: "Element UI", icon: "fas fa-layer-group", color: "#409eff" },
+        { name: "ACL / role permissions", icon: "fas fa-user-shield", color: "#334155" },
+        { name: "dompdf", icon: "fas fa-file-pdf", color: "#dc2626" },
         { name: "CSS3", icon: "fab fa-css3-alt", color: "#1572b6" },
         { name: "Tailwind CSS", icon: "fas fa-wind", color: "#38B2AC" },
         { name: "Git", icon: "fab fa-git-alt", color: "#F05032" },
         { name: "GitHub", icon: "fab fa-github", color: "#181717" },
-        { name: "Figma", icon: "fab fa-figma", color: "#F24E1E" },
         { name: "Bootstrap", icon: "fab fa-bootstrap", color: "#7952B3" },
-        { name: "jQuery", icon: "fas fa-code", color: "#0769ad" },
-        { name: "PHP Mailer", icon: "fas fa-envelope", color: "#00758f" },
         { name: "Face-api.js", icon: "fas fa-smile", color: "#6C63FF" },
         { name: "REST API", icon: "fas fa-plug", color: "#4A90E2" },
         { name: "AI-Assisted Development", icon: "fas fa-wand-magic-sparkles", color: "#7c3aed" },
         { name: "Cursor", icon: "fas fa-code", color: "#0f172a" },
         { name: "OpenAI Codex", icon: "fas fa-robot", color: "#10a37f" },
+        { name: "Claude", icon: "fas fa-wand-magic-sparkles", color: "#d97757" },
+        { name: "Gemini", icon: "fas fa-wand-magic-sparkles", color: "#4285f4" },
+        { name: "Groq / LLaMA 3", icon: "fas fa-wand-magic-sparkles", color: "#f55036" },
       ],
 
       projects: [
@@ -110,7 +122,7 @@ createApp({
           url: "https://github.com/aldrin112602/WebInn",
           repository: "https://github.com/aldrin112602/WebInn",
           tags: [
-            "Laravel 11",
+            "Laravel",
             "Face-api.js",
             "TensorFlow.js",
             "Tailwind.css",
@@ -120,58 +132,39 @@ createApp({
         {
           title: "Tingloy Ferry Reservation System",
           description:
-            "Ferry reservation platform with account creation, ticket booking, multiple payment options, group booking, automated passenger tracking, and email notifications.",
+            "Laravel and React ferry reservation platform with payment options, group bookings, one-time QR boarding, passenger tracking, and email notifications.",
           url: "https://github.com/aldrin112602/Tingloy-Ferry-Reservation-System",
           repository:
             "https://github.com/aldrin112602/Tingloy-Ferry-Reservation-System",
-          tags: ["Laravel 12", "React", "TypeScript", "Tailwind.css"],
-        },
-        // {
-        //   title: "Cookpal Front-end | Personal Recipe App",
-        //   description:
-        //     "Mobile app built with Ionic and React, powered by a Laravel API. Explore, save, and create recipes with meal planning features.",
-        //   url: "https://github.com/aldrin112602/CookPal",
-        //   repository: "https://github.com/aldrin112602/CookPal",
-        //   tags: ["Ionic", "React", "Laravel API", "TypeScript", "Tailwind.css"],
-        // },
-        // {
-        //   title: "Cookpal Backend API",
-        //   description:
-        //     "Laravel API for the Cookpal mobile app, supporting recipe browsing and user features such as saving and creating recipes.",
-        //   url: "https://github.com/aldrin112602/CookPal-API",
-        //   repository: "https://github.com/aldrin112602/CookPal-API",
-        //   tags: ["Ionic", "React", "Laravel API", "TypeScript", "Tailwind.css"],
-        // },
-        {
-          title: "Mail API",
-          description:
-            "Web API for sending emails via HTTP requests with custom sender, subject, and body content. Built with Node.js and Express for contact forms and notifications.",
-          url: "https://github.com/aldrin112602/mail-api-v1",
-          repository: "https://github.com/aldrin112602/mail-api-v1",
-          tags: ["Node.js", "Express", "REST API", "Render"],
+          tags: ["Laravel", "React", "TypeScript", "Tailwind.css"],
         },
         {
-          title: "Inntayan Cabin Reservation System",
+          title: "JobCraft",
           description:
-            "Cabin reservation system with a user-friendly interface for booking and managing reservations for both guests and admins.",
-          url: "https://github.com/aldrin112602/inntayan-cabin-reservation",
-          repository:
-            "https://github.com/aldrin112602/inntayan-cabin-reservation",
-          tags: ["PHP", "Bootstrap", "jQuery", "PHP Mailer"],
+            "Node.js and Playwright tool that finds JobStreet listings by keyword, location, and salary; drafts tailored cover letters and application answers with Gemini; and waits for confirmation before submitting.",
+          url: "https://github.com/aldrin112602/JobCraft",
+          repository: "https://github.com/aldrin112602/JobCraft",
+          tags: ["Node.js", "Playwright", "Gemini", "Telegram"],
         },
-        // {
-        //   title: "PIMS",
-        //   description:
-        //     "A comprehensive population information management system that enables registration of residents, automated record keeping, demographic analysis, and reporting. Built to improve efficiency, accuracy, and accessibility of population data for local governance.",
-        //   url: "https://github.com/aldrin112602/Population-Information-Management-System",
-        //   repository:
-        //     "https://github.com/aldrin112602/Population-Information-Management-System",
-        //   tags: ["PHP", "Bootstrap", "jQuery", "PHP Mailer"],
-        // },
+        {
+          title: "OmeTV Clone",
+          description:
+            "Anonymous video chat with instant matching, skip-to-next, and real-time video filters with presets and sliders synchronized to the chat partner.",
+          url: "https://github.com/aldrin112602/ometv-clone",
+          repository: "https://github.com/aldrin112602/ometv-clone",
+          tags: ["Node.js", "Express", "Socket.IO", "WebRTC", "TypeScript", "Vue 3"],
+        },
+        {
+          title: "Auro Ride",
+          description:
+            "Bus tracking and transport application with a React and TypeScript frontend, Node.js backend, and Stripe payment integration in sandbox mode.",
+          tags: ["React", "TypeScript", "Node.js", "Stripe (sandbox)"],
+        },
       ],
 
       contact: {
         email: "caballeroaldrin02@gmail.com",
+        phone: "0951 279 3354",
       },
     };
   },

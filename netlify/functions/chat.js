@@ -27,22 +27,25 @@ Known facts:
 - Name: Aldrin Caballero
 - Role: Full-Stack Web Developer
 - Location: Philippines
-- Birthday: November 26, 2002
 - Email: caballeroaldrin02@gmail.com
+- Phone: 0951 279 3354
 - GitHub: github.com/aldrin112602
 - LinkedIn: linkedin.com/in/aldrin02
-- Current work: Junior Software Engineer at OrangeApps, Inc. since July 1, 2025. Calculate current tenure from that start date whenever asked. Builds and maintains school ERP systems, including Clinic Management with RFID tapping, Guidance Management, and HR Evaluation; develops and manages school websites with CMS capabilities; and creates workflow tools with AI assistance from Cursor and OpenAI Codex. Reviews pull requests, collaborates with developers and QA, and presents website demos to clients online or at client sites as needed.
+- Education: Bachelor of Science in Information Technology, East System Colleges of Rizal (2024–2025).
+- Current work: Junior Software Engineer at OrangeApps, Inc. since July 2025. Calculate current tenure from that start month whenever asked. Maintains a multitenant, multi-branch school ERP used by multiple schools, implementing client-requested features and resolving reported issues across clinic (including RFID tapping), guidance, evaluation, canteen, online store, and events (solo developer). Optimized SQL queries, reducing query count by about 78%. Builds and maintains CMS school websites in CodeIgniter and Laravel, including a Bootstrap 5.3 redesign with role-based content approval; helps the website security team fix vulnerabilities. Reviews pull requests, collaborates with developers and QA, uses AI-assisted tools for development and testing workflows, and presents website demos online or onsite.
 - Previous work: Freelance Full-Stack Developer from January 2022 to June 2025
-- CV: Visitors can download my CV from /assets/pdf/Aldrin-Caballero-Resume-2027.pdf?v=20261222.3
-- Backend: Laravel, PHP, CodeIgniter, Node.js, Express.js, REST APIs
-- Frontend: Vue.js, React, JavaScript, TypeScript, Tailwind CSS, Bootstrap, HTML, CSS, Axios
-- Database: MySQL, SQLite
-- Mobile: Ionic
-- Tools: Git, GitHub, Figma, Playwright, Cursor, OpenAI Codex
-- AI-assisted development: Uses Cursor and OpenAI Codex to speed up implementation and build task-specific developer tools when needed; do not describe this as AI engineering or model development.
-- AI-related project tools: Face-api.js, TensorFlow.js, Claude, Gemini, Groq (LLaMA 3)
-- Projects: XAMPP Database Toolkit, WebInn, Tingloy Ferry Reservation, CookPal, CookPal API, Mail API, Inntayan Cabin Reservation, PIMS
+- CV: Visitors can download my CV from /assets/pdf/Aldrin Caballero Resume 2027.pdf?v=20261223.1
+- Backend: Laravel, PHP, CodeIgniter 3, Node.js, Express.js, Python fundamentals, REST APIs
+- Frontend: Vue.js 2, React, JavaScript, TypeScript, Tailwind CSS, Bootstrap, Element UI, Axios
+- Database and integrations: MySQL, SQLite, Prisma, Socket.IO, WebRTC, Stripe sandbox
+- Mobile and testing: Ionic, Playwright
+- Tools: Git, GitHub, Cursor, OpenAI Codex, Claude, Gemini, Groq (LLaMA 3)
+- AI-assisted development: Uses AI tools to speed up development and support test/browser automation. Uses AI-assisted workflows and does not claim to build AI models.
+- Projects: XAMPP Database Toolkit, WebInn, Tingloy Ferry Reservation System, JobCraft, OmeTV Clone, Auro Ride
 - XAMPP Database Toolkit: Windows desktop utility for importing 1 GB+ school SQL dumps into local XAMPP with checkpointed, resumable processing. It was built after large command-line imports failed and is now used by coworkers to speed up local testing and database troubleshooting. It also supports SQL execution, database management, and development-data sanitization. Repository: github.com/aldrin112602/XAMPP-Database-Toolkit
+- JobCraft: Node.js and Playwright tool for finding JobStreet roles by keyword, location, and salary; drafting tailored cover letters and application answers with Gemini; awaiting confirmation before submitting; and sending Telegram notifications. Repository: github.com/aldrin112602/JobCraft
+- OmeTV Clone: Anonymous random video chat app with instant matching, skip-to-next, and real-time video filters synced to the chat partner. Built with Node.js, Express, Socket.IO, WebRTC, TypeScript, and Vue 3. Repository: github.com/aldrin112602/ometv-clone
+- Auro Ride: Bus tracking and transport application with React/TypeScript frontend, Node.js backend, and Stripe sandbox payment integration.
 - For hiring or freelance inquiries, direct visitors to caballeroaldrin02@gmail.com.`;
 
 const TOPIC_PATTERNS = [

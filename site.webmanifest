@@ -1,16 +1,16 @@
 {
-  "name": "Aldrin Caballero | Full-Stack Developer",
+  "name": "Aldrin Caballero | Full-Stack Web Developer",
   "short_name": "Aldrin_dev",
-  "description": "Portfolio and resume of Aldrin Caballero, a full-stack web developer building school ERP systems, CMS-enabled school websites, and development workflow tools.",
+  "description": "Portfolio and resume of Aldrin Caballero, a full-stack web developer maintaining multitenant school ERP systems and CMS-enabled school websites.",
   "icons": [
     {
-      "src": "./android-chrome-192x192.png?v=20261222.3",
+      "src": "./android-chrome-192x192.png?v=20261223.1",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./android-chrome-512x512.png?v=20261222.3",
+      "src": "./android-chrome-512x512.png?v=20261223.1",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"

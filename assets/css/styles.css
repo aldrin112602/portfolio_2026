@@ -258,6 +258,7 @@ button { color: inherit; }
 .project-card-bottom > a { flex: 0 0 auto; color: var(--ink); font-size: 9px; font-weight: 700; white-space: nowrap; }
 .project-card-bottom > a:hover { color: var(--accent); }
 .project-card-bottom > a i { margin-left: 4px; color: var(--accent); font-size: 8px; }
+.project-card-bottom > .project-details-note { color: var(--ink-faint); font-size: 9px; line-height: 1.4; text-align: right; }
 
 .contact-section { padding: 82px 0; color: #f0f5f3; background: var(--deep); }
 .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, .72fr); align-items: center; gap: 72px; }

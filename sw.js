@@ -1,4 +1,4 @@
-const ASSET_VERSION = '20261222.3';
+const ASSET_VERSION = '20261223.1';
 const CACHE_NAME = `aldrin-portfolio-${ASSET_VERSION}`;
 const versioned = (path) => `${path}?v=${ASSET_VERSION}`;
 
@@ -12,7 +12,7 @@ const ASSETS_TO_CACHE = [
   versioned('/favicon-32x32.png'),
   versioned('/android-chrome-192x192.png'),
   versioned('/android-chrome-512x512.png'),
-  versioned('/assets/pdf/Aldrin-Caballero-Resume-2027.pdf'),
+  versioned('/assets/pdf/Aldrin Caballero Resume 2027.pdf'),
   versioned('/assets/css/styles.css'),
   versioned('/assets/js/tailwind-config.min.js'),
   versioned('/assets/js/vue-app.js'),
